@@ -76,5 +76,5 @@ Hi, I'm **Mehakdeep Singh**, but you can call me **MD**. I enjoy building web ap
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wentian506/wentian506/output/github-snake-dark.svg" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/wentian506/wentian506/output/github-snake-dark.svg" alt="Contribution Galaga" />
 </p>
