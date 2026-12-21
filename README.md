@@ -12,13 +12,11 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨🏻‍💻 About Me
 
-<img align="right" src="./cat4.png" alt="Cat at a computer surrounded by coffee mugs"/>
+<img align="right" src="./cat4.png" alt="Cat at a computer surrounded by coffee mugs" width="110" />
 
-Hi, I'm **Mehakdeep Singh**, but you can call me **MD**.
-I enjoy building web applications and exploring machine learning with Python.
-Right now I'm sharpening my problem-solving in Java and learning DevOps and system design.
+Hi, I'm **Mehakdeep Singh**, but you can call me **MD**. I enjoy building web applications and exploring machine learning with Python. Right now I'm sharpening my problem-solving in Java and learning DevOps and system design.
 
 <br clear="right" />
 
