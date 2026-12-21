@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Rainy city night banner" width="100%" />
+  <img src="./banner.jpg" alt="Rainy city night banner" width="100%" />
 </p>
 
 <h1 align="center">Hey there 👋, I'm Mehakdeep Singh (MD)</h1>
