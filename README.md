@@ -1,16 +1,78 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.jpg" alt="Rainy city night banner" width="100%" />
+</p>
 
-<!--
-**wentian506/wentian506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hey there 👋, I'm Mehakdeep Singh (MD)</h1>
 
-Here are some ideas to get you started:
+<p align="center"><b>Full-Stack Developer with an interest in AI/ML.</b></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Real-Time+Systems;Modern+Digital+Experiences" alt="Typing text" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+Hi, I'm **Mehakdeep Singh**, but you can call me **MD**.
+I enjoy building web applications and exploring machine learning with Python.
+Right now I'm sharpening my problem-solving in Java and learning DevOps and system design.
+
+---
+
+## 🚀 Currently Working On
+
+```
+✦ DSA in Java
+✦ DevOps Basics
+✦ System Design Fundamentals
+✦ Integrating a Full-Stack Project
+```
+
+---
+
+## 🛠️ Languages & Tools
+
+<img src="https://skillicons.dev/icons?i=ts,js,java,python,html,nextjs,tailwind,fastapi,postgres,supabase,aws,docker,git,github" />
+
+---
+
+## 🎯 Focused Areas
+
+```
+⚡ Web Development        →  TypeScript · JavaScript
+🤖 Machine Learning       →  Python
+🧩 Browser Extensions     →  JavaScript
+```
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Stack |
+|:-:|:--|:--|
+| **Hearthline** | A winter-relief coordination board for managing needs, volunteers, alerts, and AWS-backed records. | JavaScript · HTML · AWS DynamoDB · S3 · SNS · CloudFormation |
+| **Vayuverse** | A full-stack environmental and air-quality intelligence platform with live telemetry, forecasts, maps, and AI guidance. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/Supabase · Leaflet · Google OAuth |
+| [**cargoX**](https://github.com/wentian506/cargoX) | A rural freight and logistics coordination platform for Punjab village-to-mandi transport, with roles for senders, transporters, and admins. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/PostGIS · OR-Tools |
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)&nbsp;
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)&nbsp;
+[![Twitter](https://img.shields.io/badge/TWITTER-1DA1F2?style=for-the-badge)](https://x.com/YOUR_HANDLE)
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Let's+build+something+together!" alt="Let's build something together" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wentian506/wentian506/output/github-snake-dark.svg" alt="Contribution snake" />
+</p>
