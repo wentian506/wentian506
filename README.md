@@ -14,9 +14,13 @@
 
 ## 👨‍💻 About Me
 
+<img align="right" src="./cat.png" alt="Cat at a computer surrounded by coffee mugs" width="320" />
+
 Hi, I'm **Mehakdeep Singh**, but you can call me **MD**.
 I enjoy building web applications and exploring machine learning with Python.
 Right now I'm sharpening my problem-solving in Java and learning DevOps and system design.
+
+<br clear="right" />
 
 ---
 
@@ -53,7 +57,7 @@ Right now I'm sharpening my problem-solving in Java and learning DevOps and syst
 |:-:|:--|:--|
 | **Hearthline** | A winter-relief coordination board for managing needs, volunteers, alerts, and AWS-backed records. | JavaScript · HTML · AWS DynamoDB · S3 · SNS · CloudFormation |
 | **Vayuverse** | A full-stack environmental and air-quality intelligence platform with live telemetry, forecasts, maps, and AI guidance. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/Supabase · Leaflet · Google OAuth |
-| [**cargoX**](https://github.com/wentian506/cargoX) | A rural freight and logistics coordination platform for Punjab village-to-mandi transport, with roles for senders, transporters, and admins. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/PostGIS · OR-Tools |
+| **cargoX** | A rural freight and logistics coordination platform for Punjab village-to-mandi transport, with roles for senders, transporters, and admins. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/PostGIS · OR-Tools |
 
 ---
 
