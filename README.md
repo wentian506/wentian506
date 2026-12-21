@@ -55,7 +55,7 @@ Right now I'm sharpening my problem-solving in Java and learning DevOps and syst
 
 | Project | Description | Stack |
 |:-:|:--|:--|
-| [**Hearthline** https://github.com/wentian506/Hearthline-]| A winter-relief coordination board for managing needs, volunteers, alerts, and AWS-backed records. | JavaScript · HTML · AWS DynamoDB · S3 · SNS · CloudFormation |
+| **Hearthline** | A winter-relief coordination board for managing needs, volunteers, alerts, and AWS-backed records. | JavaScript · HTML · AWS DynamoDB · S3 · SNS · CloudFormation |
 | **Vayuverse** | A full-stack environmental and air-quality intelligence platform with live telemetry, forecasts, maps, and AI guidance. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/Supabase · Leaflet · Google OAuth |
 | **cargoX** | A rural freight and logistics coordination platform for Punjab village-to-mandi transport, with roles for senders, transporters, and admins. | Next.js · TypeScript · Tailwind CSS · FastAPI · Python · PostgreSQL/PostGIS · OR-Tools |
 
@@ -63,9 +63,9 @@ Right now I'm sharpening my problem-solving in Java and learning DevOps and syst
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)&nbsp;
-[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)&nbsp;
-[![Twitter](https://img.shields.io/badge/TWITTER-1DA1F2?style=for-the-badge)](https://x.com/YOUR_HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://www.linkedin.com/in/mehakdeep-singh-72914238a)&nbsp;
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehakdeep.s2006@gmail.com)&nbsp;
+[![Twitter](https://img.shields.io/badge/TWITTER-1DA1F2?style=for-the-badge)](https://x.com/coe53666392)
 
 ---
 
