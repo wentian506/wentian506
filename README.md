@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" src="./cat3.png" alt="Cat at a computer surrounded by coffee mugs"/>
+<img align="right" src="./cat4.png" alt="Cat at a computer surrounded by coffee mugs"/>
 
 Hi, I'm **Mehakdeep Singh**, but you can call me **MD**.
 I enjoy building web applications and exploring machine learning with Python.
