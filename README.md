@@ -4,23 +4,19 @@
 
 <h1 align="center">Hey there 👋, I'm Mehakdeep Singh (MD)</h1>
 
-<p align="center"><b>Full-Stack Developer with an interest in AI/ML.</b></p>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Real-Time+Systems;Modern+Digital+Experiences" alt="Typing text" />
+  <b>Full-Stack Developer with an interest in AI/ML.</b>
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&height=32&lines=Real-Time+Systems;Modern+Digital+Experiences" alt="Typing text" />
 </p>
-
----
 
 ## 👨🏻‍💻 About Me
 
-<img align="right" src="./cat4.png" alt="Cat at a computer surrounded by coffee mugs" width="110" />
+<img align="right" src="./cat4.png" alt="Cat at a computer surrounded by coffee mugs" width="90" />
 
 Hi, I'm **Mehakdeep Singh**, but you can call me **MD**. I enjoy building web applications and exploring machine learning with Python. Right now I'm sharpening my problem-solving in Java and learning DevOps and system design.
 
 <br clear="right" />
-
----
 
 ## 🚀 Currently Working On
 
